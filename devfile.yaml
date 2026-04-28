@@ -4,7 +4,7 @@ metadata:
   generateName: che-server-
 components:
   - container:
-      image: quay.io/devfile/universal-developer-image:ubi9-latest
+      image: quay.io/ibuziuk/universal-developer-image:tmux
       memoryLimit: 12G
       memoryRequest: 512Mi
       cpuRequest: 1000m
